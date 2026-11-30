@@ -1,7 +1,7 @@
 <?php
 variables([
 	VARLinkToSectionHome => true,
-	VAREmail => 'autosaint@amadeusweb.in',
+	VAREmail => plus_email(VARSystemEmail, 'autosaint'),
 	VAREmail2 => VARSystemEmail,
 	VARPhone => $ph = '+91-90944-22331',
 	VARWhatsapp => whatsapp_clean($ph),
